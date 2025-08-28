@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Card</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4d04e;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      width: 350px;
+      max-width: 90%;
+      box-shadow: 6px 6px 0px #000;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #f4d04e;
+      color: #000;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    .date {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .description {
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .author img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+    }
+
+    .author span {
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .card {
+        width: 100%;
+        max-width: 340px;
+      }
+      .title {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="./assets/images/illustration-article.svg" alt="Card Graphic">
+    <div class="card-content">
+      <span class="tag">Learning</span>
+      <span class="date">Published 21 Dec 2023</span>
+      <h2 class="title">HTML & CSS foundations</h2>
+      <p class="description">
+        These languages are the backbone of every website, defining structure, content, and presentation.
+      </p>
+      <div class="author">
+        <img src="./assets/images/image-avatar.webp" alt="Author">
+        <span>Greg Hooper</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
